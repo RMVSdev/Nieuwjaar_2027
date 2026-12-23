@@ -1,8 +1,7 @@
 
 
 
-Live versie : https://rmvsdev.github.io/Nieuwjaar_2027/
-https://github.com/RMVSdev/Nieuwjaar_2027
+Live versie :
 - de animatie is het best te bekijken in groter scherm (laptop, tablet, ...)
 - wegens isue in de browsers moet je eenmaal op het scherm tikken om het geluid van de vallende pakjes
  en de vuurwerkpijlen te horen.
