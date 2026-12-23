@@ -7,7 +7,10 @@ Live versie : https://rmvsdev.github.io/Nieuwjaar_2027/
  en de vuurwerkpijlen te horen.
 - rechtsboven kan je dan eventueel het geluid aan- of af zetten
 
-- Built with JavaSript,CSS en HTML
+- Built with :
+	- CSS
+	- HTML
+	- JavaSript
 
 - logica :
 	- champagnebubbels 
