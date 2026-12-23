@@ -2,6 +2,7 @@
 
 
 Live versie : https://rmvsdev.github.io/Nieuwjaar_2027/
+
 - de animatie is het best te bekijken op groter scherm (laptop, tablet, ...)
 - wegens issue in de browsers moet je eenmaal op het scherm tikken om het geluid van de vallende pakjes
  en de vuurwerkpijlen te horen.
@@ -13,6 +14,7 @@ Live versie : https://rmvsdev.github.io/Nieuwjaar_2027/
 	- JavaSript
 
 - logica :
+	- mousetrail 	
 	- champagnebubbels 
 	- vallende sneeuw
 	- fonkelende sterretjes aan de hemel
